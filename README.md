@@ -1,5 +1,7 @@
 # Awesome X402 APIs [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 <!--lint disable double-link awesome-license awesome-list-item-->
 
 [![Licence: CC0-1.0](https://img.shields.io/badge/licence-CC0--1.0-lightgrey.svg)](LICENSE) [![Settlement-verified](https://img.shields.io/badge/listings-settlement--verified-2ea44f.svg)](https://payapi.market/marketplace) [![Pay in USDC](https://img.shields.io/badge/pay-USDC%20on%20Base%2C%20Solana%20or%20Algorand-0052ff.svg)](https://payapi.market/agents)
